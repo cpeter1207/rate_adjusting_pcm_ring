@@ -1,3 +1,10 @@
+rate-adjusting-pcm-ring (3.0.0~alpha7-1) unstable; urgency=medium
+
+  * License the project under GPL version 2 or later.
+  * Publish checksummed package and source manifests for the SD image.
+
+ -- Codex <codex@users.noreply.github.com>  Fri, 04 Dec 2026 13:48:25 +0000
+
 rate-adjusting-pcm-ring (3.0.0~alpha6-1) unstable; urgency=medium
 
   * Bound converter workspaces independently of jitter FIFO capacity.
