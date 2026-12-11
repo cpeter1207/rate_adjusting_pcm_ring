@@ -1,15 +1,14 @@
 name: Required quality
 on:
-  push:
   pull_request:
-  workflow_dispatch:
 permissions:
   contents: read
   pages: write
   id-token: write
 jobs:
   quality:
-    uses: cpeter1207/rate_adjusting_pcm_ring_workflows/.github/workflows/quality.yml@main
+    uses: cpeter1207/rate_adjusting_pcm_ring_workflows/.github/workflows/quality.yml@0fa820f2f581db0fa1ccd93d8ccebaf357e8ff65
     with:
-      fast_only: ${{ github.event_name == 'push' }}
+      code_ref: 7f1a7a3c7de8954def2a4b308b792511a467bebe
+      workflow_support_ref: 0fa820f2f581db0fa1ccd93d8ccebaf357e8ff65
       samplerate_adapter_tag: v0.2.0-alpha3
